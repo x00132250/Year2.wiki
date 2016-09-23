@@ -16,4 +16,6 @@ As with Reliability, the causes of performance inefficiency are often found in v
 - Compliance with SQL programming best practices
 
 
+
+
 This information was sourced from (https://en.wikipedia.org/wiki/Software_quality#Efficiency) 
